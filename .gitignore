@@ -1,0 +1,14 @@
+# Notas personales y planificación
+PLAN_BOT_TELEGRAM.txt
+tasks/
+generate-tasks.md
+
+# Herramientas locales
+.impeccable/
+.claude/
+node_modules/
+
+# Credenciales
+.env*
+.clasp.json
+.clasprc.json

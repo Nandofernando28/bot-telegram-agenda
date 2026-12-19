@@ -1,0 +1,11 @@
+{
+  "name": "bot-telegram-agenda",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bot de Telegram en Google Apps Script que envía cada mañana un audio con tu agenda, tus tareas de Moodle y el clima",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "unir": "node herramientas/unir.js"
+  }
+}
