@@ -4,6 +4,11 @@ Un bot personal que te envía una nota de voz diaria por Telegram con el clima, 
 
 > «Buenos días Alex, se espera un día soleado, con una mínima de 22 y una máxima de 31 grados, y poca probabilidad de lluvia. Hoy, miércoles 2 de diciembre, tienes dos actividades…»
 
+<p align="center">
+  <a href="docs/audio-de-ejemplo.mp4"><img src="docs/audio.webp" width="420" alt="Chat de Telegram con las notas de voz diarias del bot"></a><br>
+  <a href="docs/audio-de-ejemplo.mp4">▶ Escuchar un audio de ejemplo (28 s)</a>
+</p>
+
 **Qué hace**
 
 - Cada día, a la hora que elijas, envía un audio con el clima y las actividades del día.
@@ -127,6 +132,11 @@ Para oír el audio sin esperar al día siguiente, envía `/hoy`.
 | `/hoy` | Envía ahora el audio de hoy |
 | `/semana` | Envía ahora el resumen de la semana |
 
+<p align="center">
+  <img src="docs/ayuda.webp" width="340" alt="Respuesta del bot a /ayuda con la lista de comandos">
+  <img src="docs/estado.webp" width="340" alt="Respuesta del bot a /estado con la configuración, el uso de voz y los últimos envíos">
+</p>
+
 Por defecto el bot revisa los mensajes cada minuto, así que **puede tardar uno o dos minutos en responder** (con el [modo rápido](#modo-rápido-webhook) responde en unos segundos). Google da 90 minutos diarios de ejecución a los activadores en las cuentas gratuitas: si en **Ejecuciones** ves que `revisarComandos` tarda 3 segundos o más, cambia `MINUTOS_REVISION_COMANDOS` a `5` en el código y ejecuta `crearDisparador`. Solo atiende al chat guardado en `TELEGRAM_CHAT_ID`. Los valores iniciales son Guayaquil y las 5:30.
 
 ## Modo rápido (webhook)
@@ -203,6 +213,7 @@ npm run unir    # regenera instalar/ a partir de apps-script/
 - `apps-script/`: código fuente, un archivo por tema.
 - `instalar/`: archivos listos para pegar en Apps Script. `Codigo.gs` es generado, no lo edites a mano.
 - `tests/`: pruebas.
+- `docs/`: imágenes y video de este README.
 - `herramientas/unir.js`: une los archivos para la instalación.
 
 En las pruebas usa siempre datos y claves inventados.
